@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#ffdce8">
+  <title>For Ivy</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@500;700&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- soft background -->
+  <div class="glow g1"></div>
+  <div class="glow g2"></div>
+  <div class="glow g3"></div>
+  <div class="hearts" id="hearts"></div>
+
+  <!-- flowers are drawn on this canvas -->
+  <canvas id="fx"></canvas>
+
+  <!-- page 1: the envelope -->
+  <section id="mail" class="scene">
+    <h1 class="script" id="introName">For Ivy</h1>
+    <p class="sub">I made something just for you</p>
+
+    <div class="envelope" id="envelope" role="button" aria-label="Open the letter" tabindex="0">
+      <div class="env-back"></div>
+      <div class="env-front"></div>
+      <div class="env-flap"></div>
+      <div class="seal">&#10084;</div>
+    </div>
+
+    <p class="hint" id="hint">Tap the envelope</p>
+    <p class="snd">&#9835; turn your sound on</p>
+  </section>
+
+  <!-- page 2: the letter -->
+  <article class="letter" id="letter">
+    <div class="orn">&#10047; &#10084; &#10047;</div>
+    <h2 id="dear"></h2>
+    <div id="lines"></div>
+    <p class="sign" id="sign"></p>
+  </article>
+
+  <!-- music player -->
+  <div class="player" id="player">
+    <div class="p-row">
+      <button class="ib" id="listBtn" aria-label="Playlist"><svg viewBox="0 0 24 24"><path d="M12 3v10.55A4 4 0 1 0 14 17V7h4V3z"/></svg></button>
+      <div class="meta">
+        <div id="tTitle"></div>
+        <div id="tArtist"></div>
+        <div class="bar" id="bar"><i id="prog"></i></div>
+      </div>
+      <button class="ib" id="prev" aria-label="Previous song"><svg viewBox="0 0 24 24"><path d="M6 6h2v12H6zM9.5 12 18 6v12z"/></svg></button>
+      <button class="ib big" id="play" aria-label="Play or pause"></button>
+      <button class="ib" id="next" aria-label="Next song"><svg viewBox="0 0 24 24"><path d="M16 6h2v12h-2zM6 18V6l8.5 6z"/></svg></button>
+    </div>
+    <ul class="tracks" id="tracks"></ul>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
